@@ -5,7 +5,7 @@ As we all know, If we combine few attack vectors together we can have a greater 
 A skilled social engineer attacker will find it easy to convince the victim to scan the QR Code by cloning the whole web application login page with an exact one but with his own attacker side QR Code.
 
 
-##  Highly Trusted Hacked Websites 
+##  Hacked highly-trusted websites and services
 Hacked websites are prone to be injected with a script that displays an Ad or a newly added section displays a cool offer, if the user scanned this QR Code with a specific targeted mobile application his account will be hijacked.
 
 
