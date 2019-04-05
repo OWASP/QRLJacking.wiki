@@ -12,5 +12,3 @@ QRLJacking
 - [[QRLJacking vs Clickjacking]]
 - [[Vulnerable Web Applications and Services]]
 - [[Recommendations and Mitigations]]
-- [[Acknowledgements]]
-- [[References]]
